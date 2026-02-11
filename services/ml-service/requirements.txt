@@ -11,7 +11,7 @@ transformers==4.47.0
 sentence-transformers==3.3.1
 
 # Computer Vision
-Pillow==11.0.0
+Pillow==12.1.1
 opencv-python==4.10.0.84
 imagehash==4.3.1
 
